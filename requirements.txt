@@ -1,0 +1,22 @@
+# =====================================================================
+# Lokalne wymagania Pythona - tylko do testów i analiz Jupyter.
+# Airflow w kontenerze instaluje swoje przez _PIP_ADDITIONAL_REQUIREMENTS.
+# =====================================================================
+pandas==2.2.3
+numpy>=1.26
+requests==2.32.3
+sqlalchemy==1.4.54
+psycopg2-binary==2.9.10
+holidays==0.59
+tenacity==8.5.0
+
+# Testy
+pytest==8.3.3
+pytest-mock==3.14.0
+
+# Analiza eksploracyjna
+jupyter==1.1.1
+matplotlib==3.9.2
+
+# Walidacja SQL bez serwera (opcjonalne, używane w tests/)
+pglast==6.13

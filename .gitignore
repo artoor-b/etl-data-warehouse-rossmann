@@ -1,0 +1,51 @@
+# =====================================================================
+# Dane (ciężkie, nie wersjonujemy)
+# =====================================================================
+data/raw/rossmann/*.csv
+data/raw/rossmann/*.zip
+data/raw/weather/*.json
+data/processed/*
+
+# Zostawiamy strukturę katalogów
+!data/raw/rossmann/.gitkeep
+!data/raw/weather/.gitkeep
+!data/processed/.gitkeep
+
+# =====================================================================
+# Airflow
+# =====================================================================
+airflow/logs/*
+!airflow/logs/.gitkeep
+airflow/airflow.db
+airflow/webserver_config.py
+airflow/airflow.cfg
+
+# =====================================================================
+# Środowisko
+# =====================================================================
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Metabase volumes (jeśli z volumes lokalnymi)
+metabase/data/
+metabase/plugins/
+
+# Notatki tymczasowe
+TODO.md
+NOTES.md
+*.local.md
